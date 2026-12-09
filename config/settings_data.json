@@ -127,6 +127,19 @@
         "type": "shopify://apps/forms/blocks/forms/8744a304-fcb1-4347-b211-bb6b4759a76a",
         "disabled": false,
         "settings": {}
+      },
+      "8063334350601039218": {
+        "type": "shopify://apps/yaman-customer-profile/blocks/profile-gate/01a258f3-d135-7ca3-b226-2efe5690fd09",
+        "disabled": false,
+        "settings": {
+          "heading": "Complete Your Profile",
+          "message": "Welcome to the Yaman International Site. Kindly complete your account information to enjoy your promotions.",
+          "button_label": "Go to Profile",
+          "require_country": true,
+          "require_gender": true,
+          "require_birthday": true,
+          "preview_in_editor": false
+        }
       }
     },
     "color_schemes": {
