@@ -141,6 +141,21 @@
         "type": "shopify://apps/gsc-countdown-timer/blocks/countdown-bar/58dc5b1b-43d2-4209-b1f3-52aff31643ed",
         "disabled": false,
         "settings": {}
+      },
+      "5545800227838785722": {
+        "type": "shopify://apps/yaman-customer-profile/blocks/guest-checkout-gate/01a258f3-d135-7ca3-b226-2efe5690fd09",
+        "disabled": false,
+        "settings": {
+          "heading": "Become a Member & Get 10% Off!",
+          "subtext": "Sign up for a new account to enjoy 10% off on your first member order.",
+          "signup_label": "Sign Up & Get 10% Off",
+          "guest_label": "Continue as Guest",
+          "login_prefix": "Already have an account?",
+          "login_label": "Log in",
+          "primary_bg": "#d81b60",
+          "primary_text": "#ffffff",
+          "preview_in_editor": false
+        }
       }
     },
     "color_schemes": {
